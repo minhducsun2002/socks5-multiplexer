@@ -1,0 +1,9 @@
+routing:
+  - prefix: 34.117.59.81/32   # CIDR-style subnet. Traffic will be matched using longest prefix matching.
+    target: 0.0.0.0:4712      # address of the SOCKS5 proxy to route traffic if the IP matches above prefix
+    
+  - prefix: 34.117.59.81/32   # Duplicates will be ignored (only the first matching entry works).
+    target: 0.0.0.0:4713      # Work is in progress to perform fallback routing.
+    
+  - prefix: 1.1.1.1/24
+    target: 0.0.0.0:4714
